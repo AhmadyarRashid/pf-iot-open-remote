@@ -719,7 +719,7 @@ jobs:
 
       - name: Archive backend test results
         if: always()
-        uses: actions/upload-artifact@4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1 # v4
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v4
         with:
           name: backend-test-results
           path: test/build/reports/tests
@@ -779,7 +779,7 @@ jobs:
 
       - name: Archive UI component test results
         if: always()
-        uses: actions/upload-artifact@4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
         with:
           name: ui-component-test-results
           path: ui/component/*/component-test-report/**
@@ -816,7 +816,7 @@ jobs:
 
       - name: Archive UI app test results
         if: always()
-        uses: actions/upload-artifact@4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
         with:
           name: ui-app-test-results
           path: ui/app/*/app-test-report/**
